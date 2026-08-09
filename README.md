@@ -41,6 +41,15 @@
 ---
 
 ## 🌟 Featured Projects
+### 🔹 AWS Retail Analytics Data Lake
+**Description:**  
+A hands-on AWS data engineering project to build a ETL pipe line learn and practice deploying data engineering workflows in AWS.
+
+**Tech Stack:**  
+S3,Glue, CloudWatch, Step Functions, IAM
+
+**Key Highlights:**
+ It demonstrates batch ingestion, data quality, transformation, cataloging, serverless SQL analytics, orchestration, failure handling, and safe reprocessing.
 
 ### 🔹 E-commerce Order Delay Prediction (MLOps with SageMaker)
 
